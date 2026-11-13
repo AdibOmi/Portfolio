@@ -69,9 +69,25 @@ export const projects = [
       "Deja View is a personal movie and TV journal for rating, reviewing, and logging rewatches. Its recommendations explain why each pick suits you, a \"Surprise me\" button finds something you haven't seen, and AI-written trivia gives you something to share with friends.",
     stack: ["React", "Hono", "SQLite", "Claude API"],
     github: "https://github.com/AdibOmi/Deja-View",
-    live: "https://deja-view.adibomi885.workers.dev",
+    live: "https://dejaview.online/",
     image: "/images/dejaview.svg",
     status: "Live",
+    highlight: false,
+  },
+  {
+    id: "trackleads",
+    title: "Trackleads",
+    tagline: "A booking tracker that helps clinics and their marketing team keep track of patients and revenue.",
+    problem:
+      "Clinics running paid ads often can't tell which patients actually came from those ads, or whether they showed up and paid, so nobody knows if the ad spend is working.",
+    description:
+      "Trackleads gives the clinic and its marketer two views on one link. The clinic logs daily bookings against a live slots-left counter and marks each visit Came or No-show in one tap. The marketer gets a dashboard of ad-sourced patients with show-up rates, total revenue, commission share, a no-show follow-up list, and CSV export. Entering a booking takes seconds: type a name, press Enter, type a phone number, press Enter.",
+    stack: ["JavaScript", "Google Apps Script", "Google Sheets", "Cloudflare Pages"],
+    github: "https://github.com/AdibOmi/trackleads",
+    live: "https://trackleads.pages.dev/",
+    image: "/images/trackleads.svg",
+    status: "Live",
+    client: true,
     highlight: false,
   },
   {
@@ -83,7 +99,7 @@ export const projects = [
     description:
       "Dent-O-Shine is the website for Dr. Ayesha Akter's dental clinic. It presents the clinic's treatments, from braces and root canals to implants and whitening, along with chamber hours, location, and one-tap WhatsApp contact for booking appointments, in both English and Bangla.",
     stack: ["React", "Vite", "Cloudflare Pages"],
-    github: null,
+    github: "https://github.com/AdibOmi/dent-o-shine-dental-clinic",
     live: "https://dent-o-shine.com/",
     image: "/images/dentoshine.svg",
     status: "Live",

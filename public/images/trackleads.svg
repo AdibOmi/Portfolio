@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="1280" height="720">
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#20242a" stroke-width="0.6" opacity="0.55"/>
+  </pattern>
+  <radialGradient id="glow" cx="50%" cy="110%" r="70%">
+    <stop offset="0" stop-color="#9db8d1" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#9db8d1" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="640" height="360" fill="#07080a"/>
+<rect width="640" height="360" fill="url(#grid)"/>
+<rect width="640" height="360" fill="url(#glow)"/>
+
+<!-- browser: clinic view -->
+<rect x="32" y="30" width="414" height="300" rx="8" fill="#0d0f12" stroke="#2e333b"/>
+<path d="M32 60 H446" stroke="#20242a"/>
+<circle cx="48" cy="45" r="3.5" fill="#2e333b"/>
+<circle cx="60" cy="45" r="3.5" fill="#2e333b"/>
+<circle cx="72" cy="45" r="3.5" fill="#2e333b"/>
+<rect x="110" y="37" width="250" height="16" rx="8" fill="#07080a" stroke="#20242a"/>
+<rect x="121" y="44" width="6" height="5" rx="1" fill="none" stroke="#4ade80" stroke-width="1"/>
+<path d="M122.2 44 v-1.6 a1.8 1.8 0 0 1 3.6 0 V44" fill="none" stroke="#4ade80" stroke-width="1"/>
+<text x="133" y="48.5" font-size="8" fill="#838d99" font-family="'DM Mono', Consolas, 'Courier New', monospace" letter-spacing="0.6">trackleads.pages.dev</text>
+
+<!-- nav -->
+<rect x="56" y="70" width="16" height="16" rx="4" fill="#9db8d1" fill-opacity="0.12" stroke="#9db8d1" stroke-opacity="0.5"/>
+<path d="M60 82 V79 M64 82 V76 M68 82 V73.5" stroke="#9db8d1" stroke-width="1.6" stroke-linecap="round"/>
+<text x="80" y="83" font-size="11" fill="#eceff2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700">Trackleads</text>
+<rect x="330" y="70" width="76" height="17" rx="8.5" fill="none" stroke="#2e333b"/>
+<rect x="332" y="72" width="36" height="13" rx="6.5" fill="#9db8d1" fill-opacity="0.15" stroke="#9db8d1" stroke-opacity="0.5"/>
+<text x="350" y="81.5" font-size="7.5" fill="#eceff2" text-anchor="middle" font-family="'DM Mono', Consolas, 'Courier New', monospace">CLINIC</text>
+<text x="387" y="81.5" font-size="7.5" fill="#838d99" text-anchor="middle" font-family="'DM Mono', Consolas, 'Courier New', monospace">ADMIN</text>
+<circle cx="421" cy="78.5" r="5" fill="none" stroke="#838d99" stroke-width="1"/>
+<path d="M421 73.5 a5 5 0 0 1 0 10 z" fill="#838d99"/>
+<path d="M32 98 H446" stroke="#20242a"/>
+
+<!-- slots left -->
+<text x="56" y="118" font-size="8" fill="#9db8d1" font-family="'DM Mono', Consolas, 'Courier New', monospace" letter-spacing="1.5">TODAY · THU 13 NOV</text>
+<rect x="56" y="126" width="170" height="78" rx="6" fill="#07080a" stroke="#2e333b"/>
+<text x="68" y="142" font-size="7" fill="#4a515c" font-family="'DM Mono', Consolas, 'Courier New', monospace" letter-spacing="1.2">SLOTS LEFT</text>
+<circle cx="211" cy="139" r="2" fill="#4ade80"/>
+<text x="68" y="176" font-size="30" fill="#eceff2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" letter-spacing="-0.5">4</text>
+<text x="90" y="176" font-size="9" fill="#838d99" font-family="'Segoe UI', Helvetica, Arial, sans-serif">of 12 today</text>
+<rect x="68" y="188" width="146" height="4" rx="2" fill="#20242a"/>
+<rect x="68" y="188" width="97" height="4" rx="2" fill="#9db8d1"/>
+
+<!-- quick add -->
+<text x="240" y="118" font-size="8" fill="#4a515c" font-family="'DM Mono', Consolas, 'Courier New', monospace" letter-spacing="1.5">QUICK ADD</text>
+<rect x="240" y="126" width="188" height="24" rx="4" fill="#07080a" stroke="#9db8d1" stroke-opacity="0.55"/>
+<text x="250" y="141.5" font-size="8.5" fill="#eceff2" font-family="'Segoe UI', Helvetica, Arial, sans-serif">Rahim Uddin</text>
+<path d="M300 132.5 V143.5" stroke="#9db8d1" stroke-width="1"/>
+<rect x="388" y="131" width="34" height="14" rx="3" fill="#16191e" stroke="#2e333b"/>
+<text x="405" y="140.5" font-size="7" fill="#838d99" text-anchor="middle" font-family="'DM Mono', Consolas, 'Courier New', monospace">Enter</text>
+<rect x="240" y="156" width="188" height="24" rx="4" fill="#07080a" stroke="#2e333b"/>
+<text x="250" y="171.5" font-size="8.5" fill="#4a515c" font-family="'DM Mono', Consolas, 'Courier New', monospace">01XXX-XXXXXX</text>
+<rect x="388" y="161" width="34" height="14" rx="3" fill="#16191e" stroke="#2e333b"/>
+<text x="405" y="170.5" font-size="7" fill="#838d99" text-anchor="middle" font-family="'DM Mono', Consolas, 'Courier New', monospace">Enter</text>
+<g font-family="'DM Mono', Consolas, 'Courier New', monospace" font-size="7" text-anchor="middle">
+  <rect x="240" y="188" width="44" height="16" rx="8" fill="#9db8d1" fill-opacity="0.15" stroke="#9db8d1" stroke-opacity="0.5"/><text x="262" y="198.5" fill="#eceff2">AD</text>
+  <rect x="290" y="188" width="56" height="16" rx="8" fill="none" stroke="#2e333b"/><text x="318" y="198.5" fill="#838d99">CLINIC</text>
+  <rect x="352" y="188" width="66" height="16" rx="8" fill="none" stroke="#2e333b"/><text x="385" y="198.5" fill="#838d99">REFERRAL</text>
+</g>
+
+<!-- bookings -->
+<path d="M32 216 H446" stroke="#20242a"/>
+<text x="56" y="234" font-size="8" fill="#4a515c" font-family="'DM Mono', Consolas, 'Courier New', monospace" letter-spacing="1.5">BOOKINGS</text>
+<text x="428" y="234" font-size="7.5" fill="#838d99" text-anchor="end" font-family="'DM Mono', Consolas, 'Courier New', monospace" letter-spacing="1">8 BOOKED</text>
+
+<g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8.5">
+  <!-- row 1: came -->
+  <rect x="56" y="242" width="372" height="22" rx="3" fill="#07080a" stroke="#2e333b"/>
+  <text x="66" y="256" fill="#eceff2">Farhana Islam</text>
+  <rect x="146" y="247" width="26" height="12" rx="3" fill="#9db8d1" fill-opacity="0.12" stroke="#9db8d1" stroke-opacity="0.4"/>
+  <text x="159" y="255.5" font-size="6.5" fill="#9db8d1" text-anchor="middle" font-family="'DM Mono', Consolas, 'Courier New', monospace">AD</text>
+  <text x="184" y="256" font-size="7.5" fill="#838d99" font-family="'DM Mono', Consolas, 'Courier New', monospace">Scaling · ৳2,500</text>
+  <rect x="362" y="246" width="60" height="14" rx="3" fill="#4ade80" fill-opacity="0.12" stroke="#4ade80" stroke-opacity="0.5"/>
+  <path d="M371 253 l2.5 2.5 l4.5 -4.5" fill="none" stroke="#4ade80" stroke-width="1.3"/>
+  <text x="383" y="256" font-size="7.5" fill="#4ade80">Came</text>
+
+  <!-- row 2: pending -->
+  <rect x="56" y="268" width="372" height="22" rx="3" fill="#07080a" stroke="#2e333b"/>
+  <text x="66" y="282" fill="#eceff2">Nusrat Jahan</text>
+  <rect x="146" y="273" width="38" height="12" rx="3" fill="none" stroke="#2e333b"/>
+  <text x="165" y="281.5" font-size="6.5" fill="#838d99" text-anchor="middle" font-family="'DM Mono', Consolas, 'Courier New', monospace">CLINIC</text>
+  <rect x="314" y="272" width="44" height="14" rx="3" fill="none" stroke="#2e333b"/>
+  <text x="336" y="282" font-size="7.5" fill="#bfc6cf" text-anchor="middle">Came</text>
+  <rect x="362" y="272" width="60" height="14" rx="3" fill="none" stroke="#2e333b"/>
+  <text x="392" y="282" font-size="7.5" fill="#bfc6cf" text-anchor="middle">No-show</text>
+
+  <!-- row 3: no-show -->
+  <rect x="56" y="294" width="372" height="22" rx="3" fill="#07080a" stroke="#2e333b"/>
+  <text x="66" y="308" fill="#838d99">Tanvir Hasan</text>
+  <rect x="146" y="299" width="26" height="12" rx="3" fill="#9db8d1" fill-opacity="0.12" stroke="#9db8d1" stroke-opacity="0.4"/>
+  <text x="159" y="307.5" font-size="6.5" fill="#9db8d1" text-anchor="middle" font-family="'DM Mono', Consolas, 'Courier New', monospace">AD</text>
+  <rect x="362" y="298" width="60" height="14" rx="3" fill="#f87171" fill-opacity="0.1" stroke="#f87171" stroke-opacity="0.45"/>
+  <text x="392" y="308" font-size="7.5" fill="#f87171" text-anchor="middle">No-show</text>
+</g>
+
+<!-- phone: admin dashboard -->
+<text x="540" y="38" font-size="8" fill="#9db8d1" text-anchor="middle" font-family="'DM Mono', Consolas, 'Courier New', monospace" letter-spacing="1.2">MARKETER VIEW</text>
+<rect x="470" y="48" width="140" height="282" rx="18" fill="#0d0f12" stroke="#2e333b"/>
+<rect x="523" y="56" width="34" height="5" rx="2.5" fill="#2e333b"/>
+<text x="482" y="83" font-size="10" fill="#eceff2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700">Ad patients</text>
+<path d="M587 80.5 a4.5 4.5 0 1 1 -1.3 -3.2 M587 75.5 V78.5 H584" fill="none" stroke="#838d99" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M470 96 H610" stroke="#20242a"/>
+
+<g font-family="'DM Mono', Consolas, 'Courier New', monospace" font-size="6.5" text-anchor="middle">
+  <rect x="480" y="104" width="26" height="13" rx="6.5" fill="none" stroke="#2e333b"/><text x="493" y="112.8" fill="#838d99">7D</text>
+  <rect x="510" y="104" width="28" height="13" rx="6.5" fill="#9db8d1" fill-opacity="0.15" stroke="#9db8d1" stroke-opacity="0.5"/><text x="524" y="112.8" fill="#eceff2">30D</text>
+  <rect x="542" y="104" width="28" height="13" rx="6.5" fill="none" stroke="#2e333b"/><text x="556" y="112.8" fill="#838d99">90D</text>
+  <rect x="574" y="104" width="26" height="13" rx="6.5" fill="none" stroke="#2e333b"/><text x="587" y="112.8" fill="#838d99">ALL</text>
+</g>
+
+<rect x="480" y="125" width="120" height="44" rx="6" fill="#07080a" stroke="#2e333b"/>
+<text x="489" y="139" font-size="7" fill="#4a515c" font-family="'DM Mono', Consolas, 'Courier New', monospace" letter-spacing="1.2">REVENUE</text>
+<text x="489" y="160" font-size="15" fill="#eceff2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" letter-spacing="-0.3">৳48,500</text>
+<path d="M560 158 l8 -5 l7 3 l9 -9 l7 2" fill="none" stroke="#4ade80" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="480" y="175" width="57" height="50" rx="6" fill="#07080a" stroke="#2e333b"/>
+<text x="487" y="188" font-size="6" fill="#4a515c" font-family="'DM Mono', Consolas, 'Courier New', monospace" letter-spacing="1">SHOW-UP</text>
+<circle cx="508.5" cy="207" r="10" fill="none" stroke="#20242a" stroke-width="3"/>
+<circle cx="508.5" cy="207" r="10" fill="none" stroke="#9db8d1" stroke-width="3" stroke-dasharray="49 63" transform="rotate(-90 508.5 207)" stroke-linecap="round"/>
+<text x="508.5" y="209.5" font-size="6.5" fill="#eceff2" text-anchor="middle" font-family="'DM Mono', Consolas, 'Courier New', monospace">78%</text>
+
+<rect x="543" y="175" width="57" height="50" rx="6" fill="#07080a" stroke="#2e333b"/>
+<text x="550" y="188" font-size="6" fill="#4a515c" font-family="'DM Mono', Consolas, 'Courier New', monospace" letter-spacing="1">COMMISSION</text>
+<text x="550" y="207" font-size="10.5" fill="#eceff2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700">৳4,850</text>
+<text x="550" y="218" font-size="6.5" fill="#838d99" font-family="'DM Mono', Consolas, 'Courier New', monospace">10% share</text>
+
+<text x="482" y="242" font-size="7" fill="#4a515c" font-family="'DM Mono', Consolas, 'Courier New', monospace" letter-spacing="1.2">FOLLOW UP</text>
+<g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="8">
+  <rect x="480" y="248" width="120" height="18" rx="4" fill="#16191e" stroke="#2e333b"/>
+  <circle cx="488" cy="257" r="2" fill="#f87171"/>
+  <text x="495" y="260" fill="#bfc6cf">Tanvir Hasan</text>
+  <path d="M588 253 c-.6 0-1.4.8-1.2 1.8 c.4 2 2.4 4 4.4 4.4 c1 .2 1.8-.6 1.8-1.2 l-1.6-1.2 l-1 .8 c-.8-.4-1.6-1.2-2-2 l.8-1z" fill="none" stroke="#838d99" stroke-width="0.9" stroke-linejoin="round"/>
+  <rect x="480" y="270" width="120" height="18" rx="4" fill="#16191e" stroke="#2e333b"/>
+  <circle cx="488" cy="279" r="2" fill="#f87171"/>
+  <text x="495" y="282" fill="#bfc6cf">Sadia Rahman</text>
+  <path d="M588 275 c-.6 0-1.4.8-1.2 1.8 c.4 2 2.4 4 4.4 4.4 c1 .2 1.8-.6 1.8-1.2 l-1.6-1.2 l-1 .8 c-.8-.4-1.6-1.2-2-2 l.8-1z" fill="none" stroke="#838d99" stroke-width="0.9" stroke-linejoin="round"/>
+</g>
+
+<rect x="480" y="298" width="120" height="20" rx="10" fill="#9db8d1"/>
+<path d="M516 303.5 V311 M512.5 308 l3.5 3.5 l3.5 -3.5 M512 314 H520" fill="none" stroke="#07080a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="526" y="311.5" font-size="8" fill="#07080a" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700">Export CSV</text>
+</svg>
