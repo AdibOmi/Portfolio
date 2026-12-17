@@ -106,6 +106,21 @@ export const projects = [
     client: true,
     highlight: false,
   },
+  {
+    id: "webpagelabs",
+    title: "WebpageLabs",
+    tagline: "The website for a small agency that builds websites, apps, and AI automation for growing businesses.",
+    problem:
+      "Small businesses need more leads, calls, and bookings, but rarely have the time or a clear online presence to get them. The agency needed a site that explains what it offers and turns visitors into enquiries.",
+    description:
+      "WebpageLabs presents the agency's four services (websites, apps & software, AI automation, and marketing), a featured case study, and clear packages from a one-time website build to monthly growth and social media plans. Visitors can get in touch by email or social links, or answer two quick questions to get a free idea for their business.",
+    stack: ["HTML", "CSS", "JavaScript", "Cloudflare"],
+    live: "https://webpagelabs.com/",
+    image: "/images/webpagelabs.svg",
+    status: "Live",
+    client: true,
+    highlight: false,
+  },
 ];
 
 export const skills = [
